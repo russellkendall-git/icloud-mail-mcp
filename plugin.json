@@ -1,0 +1,13 @@
+{
+  "name": "icloud-mail",
+  "displayName": "iCloud Mail",
+  "version": "1.0.0",
+  "description": "Search, read, filter, move, delete, draft, and send emails across all folders (including Archive and Trash) of your Apple iCloud Mail account and iCloud+ custom domains.",
+  "repository": "https://github.com/russellkendall-git/icloud-mail-mcp",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Search all my iCloud folders including Archive and Trash for recent invoices",
+    "Triage my unread iCloud inbox and archive newsletters",
+    "Draft a reply to the latest email in my inbox"
+  ]
+}

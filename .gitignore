@@ -1,0 +1,11 @@
+# Local non-secret sender settings (created per-machine by setup-keychain.sh)
+settings.json
+
+# Generated per-machine with absolute $HOME path by install.sh
+mcp_config.json
+
+# Python / macOS caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store

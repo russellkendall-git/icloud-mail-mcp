@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "icloud-mail": {
+      "command": "/usr/bin/python3",
+      "args": [
+        "__PLUGIN_DIR__/server/icloud_mail_mcp.py"
+      ]
+    }
+  }
+}
